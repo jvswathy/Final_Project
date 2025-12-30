@@ -1,0 +1,32 @@
+{% extends "home.html" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% block info %}
+<div class="container mt-5">
+            <div class="row">
+                <div class="col-lg-8">
+                    <article>
+                        <header class="mb-4">
+                            <h1 class="fw-bolder mb-1">{{article.title}}</h1>
+                            <div class="text-muted fst-italic mb-2">Posted on {{article.Updated_at}} by admin</div>
+                            <a class="badge bg-primary text-decoration-none text-light" href="#!">Web Design</a>
+                        </header>
+                        <figure class="mb-4"><img class="img-fluid rounded"
+                                src="{{article.image.url}}" alt="..." /></figure>
+                        <section class="mb-5">
+                            <p class="fs-5 mb-4">{{article.Long_desc}}</p>
+                        </section>
+                    </article>
+                </div>
+            </div>
+        </div>
+
+{% endblock info %}
+</body>
+</html>
